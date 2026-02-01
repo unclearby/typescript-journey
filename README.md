@@ -139,13 +139,3 @@ console.log(ThePet); // Output: { Type: "Rabbit", Age: 50 }
 
 ## ✨ Acknowledgments
 Made with ❤️ by [IBN AL-ARABY](https://arby.in) Always learning, always coding.
-
-```sh
-echo "# typescript-journey-" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/unclearby/typescript-journey-.git
-git push -u origin main
-```
