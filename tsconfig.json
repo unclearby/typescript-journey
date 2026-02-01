@@ -1,0 +1,15 @@
+{
+    "extends": "./app.tsconfig.json",
+    "compilerOptions": {
+        "target": "ESNext",               // Important
+        "module": "CommonJS",             // Important
+        "outDir": "_astro",               // Important To Customize Build Directory
+        "removeComments": true,           // Important! If You Need To Remove The Comments In Build Process.
+        "declaration": true,              // To Create *.d.ts In Build Process.
+        "declarationDir": "./typings",    // If you to set all types files in one folder instead of put it in the same folder of js
+        "sourceMap": true
+
+    },
+    "include": ["lib/**/*"],
+    "exclude": ["node_modules"]
+}

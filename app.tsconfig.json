@@ -1,0 +1,9 @@
+{
+    "$schema": "https://www.schemastore.org/tsconfig",
+    "compilerOptions": {
+        "baseUrl": "./",
+        "paths": {
+            "@/*": ["./lib/*"]
+        }
+    }
+}
